@@ -1,4 +1,4 @@
-## Cooking my life rn
+## ⋆｡𖦹°⭒˚｡⋆ Cooking my life rn ⋆｡𖦹°⭒˚｡⋆
 
 Hey there! I'm a developer in progress who enjoys building cool stuff, exploring AI, and occasionally questioning my life choices while debugging XD.
 
@@ -16,3 +16,4 @@ Hey there! I'm a developer in progress who enjoys building cool stuff, exploring
 - My code and I have a complicated relationship(love and hate).
 - Still learning, still experimenting, still cooking.
 
+ ## > ^. .^ < ꠹ 
