@@ -1,16 +1,17 @@
-## Hi there 👋
+## STILL COOKING...my life?!?!?!
 
-<!--
-**Julie-110405/Julie-110405** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey there! I'm a developer in progress who enjoys building cool stuff, exploring AI, and occasionally questioning my life choices while debugging.
 
-Here are some ideas to get you started:
+### 🌱Currently Exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Artificial Intelligence
+- Full-Stack Development
+- Cloud Deployment
+- How to fix a bug without creating five more
+
+### 🌷A Little About Me
+
+- I learn better by actually building things.
+- Debugging is my unpaid cardio.
+- My code and I have a complicated relationship.
+- Still learning, still experimenting, still cooking.
