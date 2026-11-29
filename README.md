@@ -14,4 +14,4 @@ Hey there! I'm a developer in progress who enjoys building cool stuff, exploring
 - Currently taking BSIT
 - I learn better by actually building things
 - My code and I have a complicated relationship (love and hate)
-- Still learning, still experimenting, still cooking
+- Still learning, still experimenting, still figuring out
