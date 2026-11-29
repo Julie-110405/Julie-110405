@@ -11,7 +11,7 @@ Hey there! I'm a developer in progress who enjoys building cool stuff, exploring
 
 ### 🌷A Little About Me
 
+- Currently taking BSIT
 - I learn better by actually building things.
-- Debugging is my unpaid cardio.
 - My code and I have a complicated relationship.
 - Still learning, still experimenting, still cooking.
