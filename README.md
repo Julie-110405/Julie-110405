@@ -1,6 +1,6 @@
 ## Cooking my life rn
 
-Hey there! I'm a developer in progress who enjoys building cool stuff, exploring AI, and occasionally questioning my life choices while debugging XD.
+Hey there! I'm a dev in progress who enjoys building cool stuff, exploring AI, and occasionally questioning my life choices while debugging XD.
 
 ### 🍄Currently Exploring ˚˖𓍢ִ໋❀
 
