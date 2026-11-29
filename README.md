@@ -12,8 +12,6 @@ Hey there! I'm a developer in progress who enjoys building cool stuff, exploring
 ### 🍓A Little About Me ✮⋆˙
 
 - Currently taking BSIT
-- I learn better by actually building things.
-- My code and I have a complicated relationship(love and hate).
-- Still learning, still experimenting, still cooking.
-
- ##             > ^. .^ < ꠹ 
+- I learn better by actually building things
+- My code and I have a complicated relationship (love and hate)
+- Still learning, still experimenting, still cooking
