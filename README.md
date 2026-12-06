@@ -7,11 +7,9 @@ Hey there! I'm a dev in progress who enjoys building cool stuff, exploring AI, a
 - Artificial Intelligence
 - Full-Stack Development
 - Cloud Deployment
-- How to fix a bug without creating five more
 
 ### 🍓A Little About Me ✮⋆˙
 
 - Currently taking BSIT
 - I learn better by actually building things
 - My code and I have a complicated relationship (love and hate)
-- Still learning, still experimenting, still figuring out
