@@ -11,5 +11,5 @@ Hey there! I'm a dev in progress who enjoys building cool stuff, exploring AI, a
 ### 🍓A Little About Me ✮⋆˙
 
 - Currently taking BSIT
-Check out my website:
-https://hirepoint-ai-frontend.vercel.app/
+- Check out my website:
+- https://hirepoint-ai-frontend.vercel.app/
